@@ -1,0 +1,5 @@
+com\globalconnectchats\User.class
+com\globalconnectchats\UserDatabase.class
+com\globalconnectchats\ValidationUtils.class
+com\globalconnectchats\GlobalConnectChats.class
+com\globalconnectchats\LoginService.class
